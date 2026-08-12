@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "benchmark-firewall"
+version = "0.1.0"
+description = "Offline exact, near, and fragment contamination audits for AI benchmarks"
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+authors = [{name = "MikeJack302"}]
+keywords = ["ai", "benchmark", "contamination", "evaluation", "data-leakage"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+]
+dependencies = []
+
+[project.scripts]
+benchmark-firewall = "benchmarkfirewall.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["benchmarkfirewall*"]

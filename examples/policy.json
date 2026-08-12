@@ -1,0 +1,9 @@
+{
+  "shingle_size": 4,
+  "min_tokens": 8,
+  "near_jaccard": 0.55,
+  "fragment_containment": 0.80,
+  "max_contamination_rate": 0.10,
+  "max_optimism_gap": 0.05,
+  "confidence": 0.95
+}
